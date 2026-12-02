@@ -15,8 +15,10 @@ body {
 
 nav {
     font-family: Twinkle Star;
+    font-size: 1.25rem;
     background-color: var(--brown);
     padding: 10px;
+    padding-bottom: 30px;
 }
 
 nav ul {
@@ -64,6 +66,30 @@ nav li:first-child {
 #sidebar a {
     width: 100%;
 }
+.menu-button{
+    display: none;
+}
+.menu-logo img{
+    height: 60px;
+    width: 100%;
+    padding-bottom: 10px;
+}
+@media(max-width: 800px){
+    .hideOnMobile{
+        display: none;
+    }
+    .menu-button{
+        display: block;
+    }
+}
+@media(max-width:400px){
+    .sidebar{
+        width: 100%;
+    }
+}
+
+
+
 
 .tagline {
   font-family: Twinkle Star;
