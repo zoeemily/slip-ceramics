@@ -382,3 +382,68 @@ i {
     height: 300px;  
     width: 350px;
 }
+
+
+/* SHOP */
+
+.allProducts {
+    padding: 30px;
+    padding-bottom: 300px;
+}
+.allProducts h3 {
+    font-family: Twinkle Star;
+    font-size: 28px;
+    text-align: center;
+    color: var(--brown);
+    padding-bottom: 20px;
+    
+}
+
+
+.prodLayout {
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.layout-item {
+    background-color: var(--primary-bg-color);
+    box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    width: 300px;
+    height: 335px;
+    justify-content: center;
+    transition: 0.5s;
+}
+
+.layout-item:hover {
+    transform: scale(1.05);
+}
+
+
+.prodimg {
+    object-fit: cover;
+    width: 300px;
+    height: 250px;
+    padding: 10px;
+    /* border: red 2px solid; */
+
+}
+.p-name {
+    font-family: Twinkle Star;
+    font-weight: bold;
+    color: var(--brown);
+    text-align: center;
+    font-size: 25px;
+    padding-top: 10px;
+    margin: 0;
+}
+.p-price {
+    font-family: Parkinsans;
+    color: var(--brown);
+    font-weight: bold;
+    font-size: 18px;
+    margin: -7px;
+    text-align: center;
+}

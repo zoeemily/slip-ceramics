@@ -28,30 +28,62 @@
 
 <body>
 
-  <nav class="nav">
-    <div class="nav-flex-container">
-      <ul>
-        <li><a href="#">Shop</a></li>
-        <li><a href="#">About</a></li>
-        <li><a href="#">Locations</a></li>
-        <li><a href="#">Contact</a></li>
-      </ul>
-    </div>
-  </nav>
+  <nav>
+    <ul id="sidebar">
+      <li onclick="hideSidebar()"><a href="#"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="26" width="26" fill="#E5D9C0"><path d="M6.4,19L5,17.6L10.6,12L5,6.4L6.4,5L12,10.6L17.6,5L19,6.4L13.4,12L19,17.6L17.6,19L12,13.4L6.4,19Z"/></svg></a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="locations.html">Locations</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
 
+    <ul>
+      <li class="menu-logo"><a href="index.html"><img src="img/fullLogo.ico" alt="logo icon of mug"></a></li>
+      <li class="hideOnMobile"><a href="shop.html">Shop</a></li>
+      <li class="hideOnMobile"><a href="about.html">About</a></li>
+      <li class="hideOnMobile"><a href="locations.html">Locations</a></li>
+      <li class="hideOnMobile"><a href="contact.html">Contact</a></li>
+      <li class="menu-button" onclick=showSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="26" width="26" fill="#E5D9C0"><path d="M3,18V16H21v2H3Zm0-5V11H21v2H3ZM3,8V6H21V8H3Z"/></svg></a></li>
+    </ul>
+  </nav> 
+
+
+  <section class="tagline">
+    <p>⊹ Ceramics made with care, for those who care ⊹</p>
+  </section>
 
 
  <section class="whoWeAre">
   <h1>Shop</h1>
   </section>
 
-<div>
-  <h3 class="productsPg" style="font-size: 40px; text-align: center;">
-    ALL PRODUCTS
+<div class="allProducts">
+  <h3 class="productsPg">
+    All Products
   </h3>
-  <ul>
-      <li>
-        <img src="img/mug.jpg" alt="mug" style="max-width: 300px; max-height: 300px;">
+  <ul class="prodLayout">
+      <li class="layout-item">
+        <img class="prodimg" src="img/cup.jpg" alt="mug">
+        <p class="p-name">Claire Cup</p>
+        <p class="p-price">$75</p>
+      </li>
+
+      <li class="layout-item">
+        <img class="prodimg" src="img/cup.jpg" alt="mug">
+        <p class="p-name">Claire Cup</p>
+        <p class="p-price">$75</p>
+      </li>
+
+      <li class="layout-item">
+        <img class="prodimg" src="img/cup.jpg" alt="mug">
+        <p class="p-name">Claire Cup</p>
+        <p class="p-price">$75</p>
+      </li>
+
+      <li class="layout-item">
+        <img class="prodimg" src="img/cup.jpg" alt="mug">
+        <p class="p-name">Claire Cup</p>
+        <p class="p-price">$75</p>
       </li>
   </ul>
 </div>
@@ -78,44 +110,65 @@
 
 
  <section class="tagline">
-    <p> ⊹ ⊹ ⊹ ⊹ ⊹ ⊹ ⊹ ⊹ ⊹ ⊹ ⊹ ⊹ ⊹ ⊹ ⊹ ⊹ ⊹ ⊹ ⊹ ⊹ ⊹ ⊹ ⊹ ⊹ ⊹ ⊹ ⊹ ⊹ ⊹ ⊹ ⊹</p>
+    <p> ⊹ ⊹ ⊹ ⊹ ⊹ ⊹ ⊹ </p>
   </section>
 
-  <footer>
-    <div class="footer">
+ <footer>
+    <div class="footer container">
       <div class="row">
 
-        <div class="col">
+        <div class="first md:col-3">
           <ul>
-            <li><a href="#">Shop</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">Locations</a></li>
-            <li><a href="#">Contact</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="locations.html">Locations</a></li>
+            <li><a href="contact.html">Contact</a></li>
             <li><a href="#">Privacy Policy</a></li>
             <li><a href="#">Terms of Service</a></li>
           </ul>
         </div>  
 
-        <div class="col">
+        <div class="second md:col-3">
           <ul>
-            <li><a href="#">FAQ</a></li>
-            <li><a href="#">Shipping</a></li>
-            <li><a href="#">Returns</a></li>
-          </ul>
+            <li><a href="index.html">FAQ</a></li>
+            <li><a href="index.html">Shipping</a></li>
+            <li><a href="index.html">Returns</a></li>
+            <br>
+          <h3>Follow Us</h3>
+          <i class="fa-brands fa-square-instagram"></i>
+          <i class="fa-brands fa-square-twitter"></i>
+          <i class="fa-brands fa-square-facebook"></i>      
+          </ul>    
         </div>  
 
-        <div class="col">
+        <div class="third md:col-3">
+          <h3 class="footerHeading">Subscribe to our newsletter!</h3>
+          <br>
           <form class="newsletter">
-            <input class="form-bub" placeholder="Name">
-            <input class="form-bub" placeholder="Email">
-            <div><a href="#" class="form-btn">Sign Up!</a></div>
+            <input class="formFill" placeholder="email">
+            <button class="signUp">Subscribe!</button>
           </form>
         </div>
+
       </div>
     </div>
   </footer>
 
+
 <p class="copyright">&copy; 2026 Slip Ceramics | ALL RIGHTS RESERVED</p>
+
+<script>
+    function showSidebar(){
+      const sidebar = document.getElementById("sidebar")
+      sidebar.style.display = 'flex'
+    }
+    function hideSidebar(){
+      const sidebar = document.getElementById("sidebar")
+      sidebar.style.display = 'none'
+    }
+</script>
+
+
 
 </body>
 </html>

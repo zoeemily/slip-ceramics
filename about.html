@@ -27,62 +27,29 @@
 </head>
 
 <body>
-.navbar {
-    background-color: var(--brown);
-    font-size: 1.25rem;
-    font-family: Twinkle Star;
-    margin: 0;
-}
 
-.navbar-logo img {
-    align-items: left;
-    max-height: 70px;
-    object-fit: cover;
-    display: flex;
-    border: var(--teal) 2px solid;
-}
+  <nav>
+    <ul id="sidebar">
+      <li onclick="hideSidebar()"><a href="#"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="26" width="26" fill="#E5D9C0"><path d="M6.4,19L5,17.6L10.6,12L5,6.4L6.4,5L12,10.6L17.6,5L19,6.4L13.4,12L19,17.6L17.6,19L12,13.4L6.4,19Z"/></svg></a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="locations.html">Locations</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
 
+    <ul>
+      <li class="menu-logo"><a href="index.html"><img src="img/fullLogo.ico" alt="logo icon of mug"></a></li>
+      <li class="hideOnMobile"><a href="shop.html">Shop</a></li>
+      <li class="hideOnMobile"><a href="about.html">About</a></li>
+      <li class="hideOnMobile"><a href="locations.html">Locations</a></li>
+      <li class="hideOnMobile"><a href="contact.html">Contact</a></li>
+      <li class="menu-button" onclick=showSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="26" width="26" fill="#E5D9C0"><path d="M3,18V16H21v2H3Zm0-5V11H21v2H3ZM3,8V6H21V8H3Z"/></svg></a></li>
+    </ul>
+  </nav> 
 
-.nav-container {
-  display: flex;
-  padding: 20px;
-  margin: auto;
-  border: var(--pink) 2px solid;
-  align-items: center;
-}
-
-
-.navbar-links ul {
-  display: flex;
-  flex-wrap: wrap;
-  flex-direction: row;
-  list-style-type: none;
-  border: var(--teal) 2px solid;
-}
-
-.navbar a {
-  color: var(--primary-bg-color);
-  text-decoration: none;
-  padding: 7px 15px;
-}
-  <nav class="navbar">
-
-    <div class="nav-container">
-
-      <a class="navbar-logo"><img src="img/full logo.png" alt="slip logo"></a>
-      
-        <div class="navbar-links">
-          <ul>
-            <li><a href="shop.html">Shop</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="locations.html">Locations</a></li>
-            <li><a href="contact.html">Contact</a></li>
-          </ul>
-        </div>
-        
-        
-    </div>
-  </nav>
+  <section class="tagline">
+    <p>⊹ Ceramics made with care, for those who care ⊹</p>
+  </section>
 
 
   <section class="whoWeAre">
@@ -166,6 +133,19 @@
   </footer>
 
 <p class="copyright">&copy; 2026 Slip Ceramics | ALL RIGHTS RESERVED</p>
+
+<script>
+    function showSidebar(){
+      const sidebar = document.getElementById("sidebar")
+      sidebar.style.display = 'flex'
+    }
+    function hideSidebar(){
+      const sidebar = document.getElementById("sidebar")
+      sidebar.style.display = 'none'
+    }
+</script>
+
+
 
 </body>
 </html>
