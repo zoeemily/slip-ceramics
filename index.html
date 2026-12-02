@@ -10,6 +10,7 @@
 
     <link rel="stylesheet" href="style.css">
 
+    <link rel="icon" href="img/mugicon.ico">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,16 +27,26 @@
 
 <body>
 
-  <nav class="nav">
-    <div class="nav-flex-container">
-      <ul>
-        <li><a href="shop.html">Shop</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="locations.html">Locations</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </div>
-  </nav>
+  <nav>
+    <ul id="sidebar">
+      <li><a href="#">Logo</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="locations.html">Locations</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <ul>
+      <li><a href="#">Logo</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="locations.html">Locations</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li onclick=showSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="26" width="26" fill="#E5D9C0"><path d="M3,18V16H21v2H3Zm0-5V11H21v2H3ZM3,8V6H21V8H3Z"/></svg></a></li>
+    </ul>
+  </nav> 
+
+
 
   <section class="tagline">
     <p>⊹ Ceramics made with care, for those who care ⊹</p>
@@ -201,6 +212,16 @@
   </footer>
 
 <p class="copyright">&copy; 2026 Slip Ceramics | ALL RIGHTS RESERVED</p>
+
+
+
+<script>
+    function showSidebar(){
+      const sidebar = document.getElementById("sidebar")
+      sidebar.style.display = 'flex'
+    }
+</script>
+
 
 </body>
 </html>
