@@ -683,3 +683,38 @@ i {
 }
 
 
+
+.contact-card { max-width: 420px; margin: 2rem auto; font-family: parkinsans; padding: 30px 0;}
+.contact-card label { display: block; font-weight: 600; color: var(--brown); }
+.contact-card input { width: 100%; padding: 0.65rem; margin-top: 0.3rem; box-sizing: border-box; background-color: var(--pink); }
+.contact-card button {
+    background-color: var(--teal);
+    color: var(--primary-bg-color);
+    text-decoration: none;
+    border-radius: 10px;
+    font-family: parkinsans;
+    font-size: 1rem;
+    text-align: center;
+    padding: 10px 30px;
+    margin-top: 20px;
+    border-style: none;
+}
+
+.contactSocials {
+    color: var(--brown);
+    font-family: parkinsans;
+    text-align: center;
+    padding-top: 60px;
+}
+.contactSocials i {
+    color: var(--brown);
+    font-size: 48px;
+}
+
+.formH {
+    color: var(--brown);
+    font-family: parkinsans;
+    font-size: 22px;
+    text-align: center;
+    padding-top: 40px;
+}
