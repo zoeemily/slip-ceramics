@@ -328,8 +328,8 @@ img.handsPic {
   background-color: var(--pink);
   display: flex;         
   justify-content: center; 
-  gap: 30px;  
-  padding: 50px 80px;          
+  gap: 10px;  
+  padding: 50px 80px 70px 80px;          
 }
 @media (max-width: 700px) {
     .bowls, .pottery {
@@ -345,16 +345,16 @@ img.handsPic {
 
 .pottery {
   display: flex;         
-  align-items: center;   
-  gap: 30px 45px;  
-  padding: 20px;          
+  justify-content: center;   
+  gap: 10px;  
+  padding: 50px 80px 70px 80px;          
 }
 .bowlsText, .potteryText {
     color: var(--brown);
     margin: 30px;
 }
 .bowlsText, .potteryText h2 {
-    font-family: Twinkle Star;
+    font-family: Parkinsans;
 }
 .bowlsText, .potteryText p {
     font-family: Parkinsans;
@@ -437,7 +437,7 @@ img.handsPic {
 .shopcatbtn {
     background-color: var(--brown);
     border-radius: 10px;
-    padding: 7px 30px;
+    padding: 7px 70px;
     text-decoration: none;
     color: var(--primary-bg-color);
     font-family: parkinsans;
@@ -466,7 +466,7 @@ img.handsPic {
     align-items: center;
     color: white;
     text-align: center;
-    font-family: twinkle star;
+    font-family: parkinsans;
 }
 
 footer {
@@ -502,8 +502,8 @@ footer {
     font-family: parkinsans;
     font-size: 1rem;
     text-align: center;
-    padding: 5px 10px;
-    margin-top: 10px;
+    padding: 7px 10px;
+    margin-top: 5px;
     border-style: none;
 }
 
@@ -514,10 +514,12 @@ input {
     font-family: parkinsans;
     font-size: 1rem;
     border-style: none;
+    padding: 7px;
 }
 
 .footerHeading {
-    font-family: Twinkle Star;
+    padding-top: 10px;
+    font-family: Parkinsans;
     font-size: 18px;
     color: var(--primary-bg-color);
 }
@@ -604,24 +606,24 @@ i {
 /* SHOP */
 
 .allProducts {
-    padding: 30px;
-    padding-bottom: 300px;
+    padding: 50px;
+    padding-bottom: 100px;
 }
 .allProducts h3 {
-    font-family: Twinkle Star;
-    font-size: 28px;
+    font-family: Parkinsans;
+    font-size: 36px;
     text-align: center;
     color: var(--brown);
     padding-bottom: 20px;
     
 }
 
-
 .prodLayout {
     display: flex;
     justify-content: space-around;
     flex-direction: row;
     flex-wrap: wrap;
+    list-style: none;
 }
 
 .layout-item {
@@ -630,6 +632,7 @@ i {
     border-radius: 10px;
     width: 300px;
     height: 335px;
+    margin-top: 50px;
     justify-content: center;
     transition: 0.5s;
 }
@@ -664,3 +667,19 @@ i {
     margin: -7px;
     text-align: center;
 }
+
+/* LOCATION */
+
+.locationMap {
+    text-align: center;
+    color: var(--brown);
+    font-family: parkinsans;
+    font-size: 36px;
+    padding-bottom: 50px;
+}
+
+.locationMap h2 {
+    padding-bottom: 30px;
+}
+
+
