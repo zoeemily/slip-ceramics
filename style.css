@@ -111,60 +111,235 @@ img.handsPic {
   max-height: 400px;
 }
 
-.bestSellers {
-    padding: 50px;
-    align-items: center;
-}
 
 .bestSellers h1 {
-    font-family: Twinkle Star;
-    font-weight: bold;
+    font-family: parkinsans;
     color: var(--brown);
-    font-size: 28px;
+    font-size: 36px;
     text-align: center;
-    padding: 15px 0px 20px 0px;
+    padding-top: 50px;
+}
+.bestcontainer {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px 80px 60px 80px;
+}
+@media (max-width: 300px) {
+    .bestcontainer {   
+        flex-direction: column;
+    }
 }
 
-.bestsellcard {
-    color: var(--brown);
-    padding: 10px 0 30px 0;
-}
 
-.bestsellcard h5 {
-    font-family: twinkle star;
-    font-weight: bold;
-    font-size: 20px;
-    padding: 15px 0 10px 0;
+.box-1 {
+    flex: 1 300px;
+    height: 300px;
+    text-align: center;
+    padding: 10px;
+    margin: 0;
 }
-
-.card-img {
-    border-radius: 10px;
-    max-width: 250px;
-    max-height: 150px;
+.box-1 img {
     object-fit: cover;
+    border-radius: 10px;
+    height: 150px;
+    width: 175px;
+}
+.bestCard {
+    padding: 10px;
+}
+.box-1 h5 {
+    padding-top: 10px;
+    font-family: twinkle star;
+    color: var(--brown);
+    font-size: 24px;
+    margin: 0;
+}
+.box-1 p {
+    font-family: parkinsans;
+    color: var(--brown);
+    margin: 0;
+    padding-bottom: 10px
+}
+.shopbutton {
+    background-color: var(--pink);
+    border-radius: 10px;
+    padding: 7px 15px;
+    text-decoration: none;
+    color: var(--brown);
+    font-family: parkinsans;
+}
+.shopbutton:hover {
+    background-color: var(--teal);
 }
 
-.shopbutton {
-    font-family: Parkinsans;
-    background-color: var(--pink);
-    color: var(--brown);
-    text-decoration: none;
-    border-radius: 5px;
+.box-2 {
+    flex: 1 300px;
+    height: 300px;
     text-align: center;
-    padding: 7px 25px;
+    padding: 10px;
+    margin: 0;
 }
+.box-2 img {
+    object-fit: cover;
+    border-radius: 10px;
+    height: 150px;
+    width: 175px;
+}
+.bestCard {
+    padding: 10px;
+}
+.box-2 h5 {
+    padding-top: 10px;
+    font-family: twinkle star;
+    color: var(--brown);
+    font-size: 24px;
+    margin: 0;
+}
+.box-2 p {
+    font-family: parkinsans;
+    color: var(--brown);
+    margin: 0;
+    padding-bottom: 10px
+}
+
+.box-3 {
+    flex: 1 300px;
+    height: 300px;
+    text-align: center;
+    padding: 10px;
+    margin: 0;
+}
+.box-3 img {
+    object-fit: cover;
+    border-radius: 10px;
+    height: 150px;
+    width: 175px;
+}
+.bestCard {
+    padding: 10px;
+}
+.box-3 h5 {
+    padding-top: 10px;
+    font-family: twinkle star;
+    color: var(--brown);
+    font-size: 24px;
+    margin: 0;
+}
+.box-3 p {
+    font-family: parkinsans;
+    color: var(--brown);
+    margin: 0;
+    padding-bottom: 10px
+}
+
+.box-4 {
+    flex: 1 300px;
+    height: 300px;
+    text-align: center;
+    padding: 10px;
+    margin: 0;
+}
+.box-4 img {
+    object-fit: cover;
+    border-radius: 10px;
+    height: 150px;
+    width: 175px;
+}
+.bestCard {
+    padding: 10px;
+}
+.box-4 h5 {
+    padding-top: 10px;
+    font-family: twinkle star;
+    color: var(--brown);
+    font-size: 24px;
+    margin: 0;
+}
+.box-4 p {
+    font-family: parkinsans;
+    color: var(--brown);
+    margin: 0;
+    padding-bottom: 10px
+}
+
+.box-5 {
+    flex: 1 300px;
+    height: 300px;
+    text-align: center;
+    padding: 10px;
+    margin: 0;
+}
+.box-5 img {
+    object-fit: cover;
+    border-radius: 10px;
+    height: 150px;
+    width: 175px;
+}
+.bestCard {
+    padding: 10px;
+}
+.box-5 h5 {
+    padding-top: 10px;
+    font-family: twinkle star;
+    color: var(--brown);
+    font-size: 24px;
+    margin: 0;
+}
+.box-5 p {
+    font-family: parkinsans;
+    color: var(--brown);
+    margin: 0;
+    padding-bottom: 10px
+}
+
+.box-6 {
+    flex: 1 300px;
+    height: 300px;
+    text-align: center;
+    padding: 10px;
+    margin: 0;
+}
+.box-6 img {
+    object-fit: cover;
+    border-radius: 10px;
+    height: 150px;
+    width: 175px;
+}
+.bestCard {
+    padding: 10px;
+}
+.box-6 h5 {
+    padding-top: 10px;
+    font-family: twinkle star;
+    color: var(--brown);
+    font-size: 24px;
+    margin: 0;
+}
+.box-6 p {
+    font-family: parkinsans;
+    color: var(--brown);
+    margin: 0;
+    padding-bottom: 10px
+}
+
+
 
 .bowls {
   background-color: var(--pink);
   display: flex;         
-  align-items: center;   
+  justify-content: center; 
   gap: 30px;  
-  padding: 20px;          
+  padding: 50px 80px;          
 }
-
-.side-image {
-  width: 300px;          
-  height: auto;    
+@media (max-width: 700px) {
+    .bowls, .pottery {
+        flex-wrap: wrap;
+    }
+}
+.side-image {      
+  height: 250px; 
+  width: 300px;
+  object-fit: cover;   
   opacity: 70%;      
 }
 
@@ -174,65 +349,107 @@ img.handsPic {
   gap: 30px 45px;  
   padding: 20px;          
 }
-
-.text-content {
+.bowlsText, .potteryText {
     color: var(--brown);
     margin: 30px;
 }
-
-.text-content h2 {
+.bowlsText, .potteryText h2 {
     font-family: Twinkle Star;
 }
-
-.text-content p {
+.bowlsText, .potteryText p {
     font-family: Parkinsans;
     font-size: 1rem;
 }
 
-.shopBy {
+
+
+
+/* .shopBy {
     background-color: var(--teal);
     color: var(--brown);
     font-family: Twinkle Star;
     padding: 15px 15px 15px 40px;
+    display: flex;
 }
-
+@media (max-width: 700px) {
+    .carousel-inner {
+        flex-wrap: wrap;
+    }
+}
 .shopBy h1 {
     color: var(--primary-bg-color);
     text-align: center;
     padding: 30px 15px 20px 15px;
-}
+} */
 
-img.cup {
-    max-width: 100%;
-    max-height: 100%;
-    
-}
 
-.carousel-inner {
-    padding: 1em;
+
+.shopcat {
+    background-color: var(--teal);
+    padding: 50px;
     display: flex;
+    align-content: center;
 }
-.carousel-item {
-    display: block;
-    margin-right: 0;
-    flex: 0 0 calc(100%/3);
+@media (max-width: 800px) {
+    .shopcat {
+        flex-direction: column;
+        flex-wrap: wrap;
+    }
 }
-.card {
-    margin: 0 .5em;
-    padding: 15px;
+.shopheading h1 {
+    font-family: parkinsans;
+    color: var(--primary-bg-color);
+    font-size: 36px;
+    text-align: center;
+    background-color: var(--teal);
+    margin: 0;
+    padding-top: 30px;
+}
+.shopcatcard {
+    flex: 1;
+    text-align: center;
+}
+/* .shopcatcard img {
+    object-fit: cover;
+    border-radius: 10px;
+    height: 150px;
+    width: 175px;
+} */
+.bestCard {
+    max-width: 300px;
+    border-radius: 10px;
+    padding: 0 0 30px 0;
+}
+.shopcatcard h5 {
+    padding: 20px 0 10px 0;
+    font-family: twinkle star;
     color: var(--brown);
-    background-color: var(--pink);
-    border: none;
+    font-size: 24px;
+    margin: 0;
+}
+.shopcatcard p {
+    font-family: parkinsans;
+    color: var(--brown);
+    margin: 0;
+    padding-bottom: 10px
 }
 
-.carousel-btn {
+.shopcatbtn {
     background-color: var(--brown);
-    color: var(--primary-bg-color);
+    border-radius: 10px;
+    padding: 7px 30px;
     text-decoration: none;
-    border-radius: 5px;
-    text-align: center;
-    padding: 10px 5px;
+    color: var(--primary-bg-color);
+    font-family: parkinsans;
 }
+.shopcatbtn:hover {
+    background-color: var(--primary-bg-color);
+    color: var(--brown);
+}
+
+
+
+
 
 .this-section {
     background-image: url("img/vases.jpg");
